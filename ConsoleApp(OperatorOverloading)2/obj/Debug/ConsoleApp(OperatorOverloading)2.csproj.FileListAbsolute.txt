@@ -1,0 +1,7 @@
+C:\С#\77\ConsoleApp(OperatorOverloading)2\bin\Debug\ConsoleApp(OperatorOverloading)2.exe.config
+C:\С#\77\ConsoleApp(OperatorOverloading)2\bin\Debug\ConsoleApp(OperatorOverloading)2.exe
+C:\С#\77\ConsoleApp(OperatorOverloading)2\bin\Debug\ConsoleApp(OperatorOverloading)2.pdb
+C:\С#\77\ConsoleApp(OperatorOverloading)2\obj\Debug\ConsoleApp(OperatorOverloading)2.csproj.AssemblyReference.cache
+C:\С#\77\ConsoleApp(OperatorOverloading)2\obj\Debug\ConsoleApp(OperatorOverloading)2.csproj.CoreCompileInputs.cache
+C:\С#\77\ConsoleApp(OperatorOverloading)2\obj\Debug\ConsoleApp(OperatorOverloading)2.exe
+C:\С#\77\ConsoleApp(OperatorOverloading)2\obj\Debug\ConsoleApp(OperatorOverloading)2.pdb
